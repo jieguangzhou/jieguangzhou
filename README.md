@@ -21,5 +21,7 @@
 🤖 Done. Here's a table with the parties, dates, and amounts.
 
 **Now**<br>
-👨 Be quiet, be quiet. Let Claude cook.<br>
-🤖 *Cooking…* 🍳
+👨 Claude, build me an app.<br>
+🤖 *Cooking…*<br>
+👥 Is it done yet?<br>
+👨 Be quiet, be quiet. Let Claude cook.
