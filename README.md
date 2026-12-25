@@ -20,7 +20,7 @@
 
 > 👨 Find our contracts expiring in the next month and give me a table.<br>
 > 🤖 *Searching for expiring contracts… Getting the metadata… Building the table…*<br>
-> 🤖 Done. Here's a table with the parties, dates, and amounts.
+> 🤖 Done. Names, expiration dates, and contract values are all in there.
 
 **Now**
 
