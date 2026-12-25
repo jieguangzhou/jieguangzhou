@@ -24,7 +24,6 @@
 
 **Now**
 
-> 👨 I'm going to bed.<br>
-> 🤖 **Claude:** Codex, can you review this?<br>
-> 🤖 **Codex:** Sure. Should we ask him first?<br>
-> 🤖 **Claude:** Be quiet, he's sleeping. Let me cook.
+> 👨 I'm going to bed. Do a good job!<br>
+> 🤖 **Claude:** Good night! 🌙<br>
+> 🤖 **Claude:** Codex, go review this.
