@@ -16,7 +16,7 @@
 > 👨 Total sales by region for the last three months, highest first.<br>
 > 🤖 `SELECT region, SUM(amount) AS total FROM orders WHERE order_date >= CURRENT_DATE - INTERVAL '3 months' GROUP BY region ORDER BY total DESC;`
 
-**2025 · AI agent for legal contracts**
+**2025 · AI agents for company data and documents**
 
 > 👨 Find the contracts expiring in the next month and tell me what's in them.<br>
 > 🤖 *Searching for expiring contracts… Getting metadata and summaries… Putting it all together…*<br>
