@@ -1,9 +1,9 @@
 ### Hi, I'm Jalon 👋
 
-I build backends and memory systems for AI agents.
+10 years of teaching machines to talk:
 
-- 🛠️ Previously Founding Engineer at [Superduper](https://github.com/superduper-io/superduper), where I built the commercial agent framework
-- 🌐 [Apache DolphinScheduler](https://github.com/apache/dolphinscheduler) Committer
-- 🧠 Building Delta, a long-term memory system for agents, for my own daily use
-- 🌏 Working remotely from China
-- 💸 Former Machine Learning Engineer, now a full-time AI agent subscription payer
+- **2016 · Smart speakers:** "Hi, what's your name?" "I'm your smart speaker."
+- **2018 · Phone bots:** "Hello, is this Mr. Wang? I'm calling from..."
+- **2022 · WhaleOps, [Apache DolphinScheduler](https://github.com/apache/dolphinscheduler) Committer:** "Write me a SQL query for last month's orders."
+- **2023 · [Superduper](https://github.com/superduper-io/superduper), Founding Engineer:** "Which contracts expire in the next week?"
+- **Now:** "Claude, I'm going to bed. Get it done and tell me tomorrow. Codex still has quota left, so remember to give it some work too."
