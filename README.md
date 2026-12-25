@@ -19,7 +19,7 @@
 **2025 · AI agent for legal contracts**
 
 > 👨 Find the contracts expiring in the next month and tell me what's in them.<br>
-> 🤖 *Searching for expiring contracts… Reading each one… Writing summaries…*<br>
+> 🤖 *Searching for expiring contracts… Getting metadata and summaries… Putting it all together…*<br>
 > 🤖 Done. Here's a table with names, expiration dates, and contract values, plus a summary of each contract.
 
 **Now**
