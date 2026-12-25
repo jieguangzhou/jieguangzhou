@@ -1,6 +1,4 @@
-### Hi, I'm Jalon 👋
-
-10 years of teaching machines to talk:
+### 10 years of teaching machines to talk
 
 **2016 · Smart speaker**<br>
 👨 What's the weather like today?<br>
