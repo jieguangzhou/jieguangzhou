@@ -17,6 +17,7 @@
 
 **2025 · AI agent for legal contracts**<br>
 👨 Go through all our PDF contracts and find the ones expiring in the next month.<br>
+🤖 *Reading PDFs… Extracting key terms… Checking dates…*<br>
 🤖 Done. Here's a table with the parties, dates, and amounts.
 
 **Now**<br>
